@@ -49,23 +49,27 @@ Your Markdown file should define steps as follows:
 
 ---
 {{< step label="Introduction" >}}
-# Welcome
-This is a paragraph in my terminal slideshow.
+  # Slide One 
+  This is a paragraph in my terminal slideshow.
+  
+  * Item 1
+  * Item 2
 
-* Item 1
-* Item 2
 {{< /step >}}
 
 ---
 {{< step label="Code Example" >}}
-Check out this Go code:
 
-```go
-func main() {
-    fmt.Println("Hello, Terminal!")
-}
+  # Slide Two 
+  Check out this Go code:
+  
+  ```go
+  func main() {
+      fmt.Println("Hello, Terminal!")
+  }
+  
+  ```
 
-```
 {{< /step >}}
 
 
